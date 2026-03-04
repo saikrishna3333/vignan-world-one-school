@@ -1,4 +1,5 @@
 import { PageHeader } from "@/components/layout/PageHeader";
+import { motion } from "framer-motion";
 
 export default function Gallery() {
   const images = [
@@ -20,19 +21,26 @@ export default function Gallery() {
         imageUrl="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1920&h=800&fit=crop"
       />
 
-      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+      <section className="py-32 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8">
           {images.map((src, i) => (
-            <div key={i} className="break-inside-avoid overflow-hidden rounded-2xl group relative cursor-pointer shadow-md">
+            <motion.div 
+              key={i} 
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.05 }}
+              className="break-inside-avoid overflow-hidden rounded-[2rem] group relative cursor-pointer shadow-xl"
+            >
               <img 
                 src={src} 
                 alt={`Gallery image ${i + 1}`} 
-                className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700"
+                className="w-full h-auto object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000"
               />
-              <div className="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                <span className="text-white font-bold tracking-widest uppercase text-sm border border-white px-4 py-2 rounded-full">View</span>
+              <div className="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center backdrop-blur-sm">
+                <span className="text-white font-black tracking-[0.2em] uppercase text-sm border-2 border-white px-8 py-3 rounded-full hover:bg-white hover:text-primary transition-all">View</span>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </section>

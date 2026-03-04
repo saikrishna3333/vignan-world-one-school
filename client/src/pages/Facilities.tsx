@@ -1,4 +1,5 @@
 import { PageHeader } from "@/components/layout/PageHeader";
+import { motion } from "framer-motion";
 
 export default function Facilities() {
   const facilities = [
@@ -42,22 +43,31 @@ export default function Facilities() {
         imageUrl="https://images.unsplash.com/photo-1562774053-701939374585?w=1920&h=800&fit=crop"
       />
 
-      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <section className="py-32 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
           {facilities.map((fac, i) => (
-            <div key={i} className="bg-white rounded-2xl overflow-hidden shadow-lg border border-border group">
-              <div className="h-56 overflow-hidden">
+            <motion.div 
+              key={i}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.1 }}
+              whileHover={{ y: -10 }}
+              className="bg-white rounded-[2.5rem] overflow-hidden shadow-2xl border border-border group"
+            >
+              <div className="h-72 overflow-hidden relative">
                 <img 
                   src={fac.img} 
                   alt={fac.title} 
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000"
                 />
+                <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-700" />
               </div>
-              <div className="p-6">
-                <h3 className="text-xl font-display font-bold text-primary mb-2">{fac.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">{fac.desc}</p>
+              <div className="p-10">
+                <h3 className="text-2xl font-bold text-primary mb-4 tracking-tight group-hover:text-secondary transition-colors">{fac.title}</h3>
+                <p className="text-muted-foreground text-lg leading-relaxed font-medium">{fac.desc}</p>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </section>
