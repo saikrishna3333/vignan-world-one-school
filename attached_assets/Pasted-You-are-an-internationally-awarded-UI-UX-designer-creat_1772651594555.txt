@@ -1,0 +1,356 @@
+You are an internationally awarded UI/UX designer, creative technologist, motion designer, and full-stack developer with 15+ years of experience designing premium websites similar to Apple, Tesla, and Stripe.
+
+Your task is to redesign the entire website:
+
+https://vignanworldoneschool.org/
+
+IMPORTANT RULES
+
+1. DO NOT remove any content, sections, pages, or information from the existing website.
+2. The same menus and pages must remain.
+3. However, the UI/UX, animations, layout, visual hierarchy, and experience must be completely modern and premium.
+4. The website must feel like a world-class international school website.
+
+---
+
+PRIMARY GOAL
+
+The website must feel:
+
+Premium
+Modern
+Interactive
+Educational
+Inspirational
+
+Visitors must feel **“this school is world-class”**.
+
+---
+
+TECH STACK
+
+Frontend
+
+Next.js
+React
+Tailwind CSS
+Framer Motion
+Three.js
+GSAP
+
+Performance
+
+Image optimization
+Lazy loading
+Intersection observers
+90+ Lighthouse score
+
+---
+
+THEME SYSTEM
+
+Primary Color
+#0A2540 (Academic Navy)
+
+Secondary Color
+#4F9CF9 (Modern Blue)
+
+Accent Color
+#FFD166 (Achievement Gold)
+
+Background
+#F5F9FF (Soft White)
+
+Text
+#1A1A1A
+
+---
+
+TYPOGRAPHY
+
+Heading Font
+Sora
+
+Body Font
+Inter
+
+Hero Font
+Bold modern typography similar to Apple website hero sections.
+
+---
+
+GLOBAL DESIGN STYLE
+
+Glassmorphism UI cards
+Soft shadows
+Gradient backgrounds
+Large whitespace
+Rounded components
+Floating UI elements
+Smooth scroll storytelling
+
+---
+
+SIGNATURE INTERACTIVE EFFECT
+
+The homepage must include a signature experience similar to Apple product pages.
+
+Create a hero section with:
+
+3D animated campus scene.
+
+When the user moves their mouse:
+
+Campus buildings move slightly (parallax)
+Light reflections move
+Clouds slowly animate
+School logo forms with particles
+
+When user scrolls:
+
+Buildings animate into place
+Student achievements appear
+Numbers animate (1000+ students etc.)
+
+---
+
+HOMEPAGE STRUCTURE (EXPANDED)
+
+Hero Section
+
+3D animated campus
+School tagline
+Admissions CTA
+Explore campus CTA
+
+Trust Banner
+
+Awards
+Affiliations
+Academic recognition
+
+About School
+
+Mission
+Vision
+Values
+
+Principal Message
+
+Message from principal
+Photo with subtle animation
+
+Why Choose Our School
+
+Modern learning
+Global curriculum
+Holistic development
+
+Academic Programs
+
+Primary school
+Middle school
+Senior school
+
+Campus Facilities
+
+Smart classrooms
+Labs
+Sports complex
+Library
+
+Virtual Campus Tour
+
+Interactive campus experience
+360° campus view
+
+Achievements
+
+Olympiads
+Academic awards
+Sports achievements
+
+Student Life
+
+Clubs
+Activities
+Leadership programs
+
+Innovation & Technology
+
+Robotics
+AI learning
+STEM labs
+
+Global Exposure
+
+International collaborations
+Exchange programs
+
+Admissions Process
+
+Step-by-step admission guide
+
+Testimonials
+
+Parents
+Students
+Alumni
+
+Events & News
+
+Upcoming events
+Recent news
+
+Photo Gallery
+
+Campus images
+Events
+Students
+
+Call To Action
+
+Apply for admission
+Schedule campus visit
+
+Contact Section
+
+Address
+Map
+Phone
+Email
+
+---
+
+SPECIAL EFFECTS THROUGHOUT WEBSITE
+
+Add subtle premium effects like Apple website.
+
+Effects to include:
+
+Parallax scrolling sections
+
+Smooth reveal animations
+
+Image zoom on scroll
+
+Floating UI elements
+
+Interactive hover cards
+
+Magnetic buttons
+
+Light sweep animation on buttons
+
+Glassmorphism cards
+
+---
+
+MICRO INTERACTIONS
+
+Buttons
+
+Glow on hover
+Ripple click effect
+
+Cards
+
+Lift on hover
+Shadow depth change
+
+Images
+
+Zoom hover effect
+Parallax movement
+
+---
+
+SCROLL STORYTELLING SECTIONS
+
+Create sections where:
+
+Images animate as user scrolls.
+
+Example:
+
+Campus image slowly reveals
+Students appear
+Statistics animate
+
+---
+
+ADVANCED UI COMPONENTS
+
+Sticky transparent navbar
+Animated dropdown menus
+Floating admissions button
+Scroll progress indicator
+Animated counters
+Video backgrounds
+Interactive gallery
+
+---
+
+MOBILE EXPERIENCE
+
+Mobile must feel premium.
+
+Mobile features:
+
+Sticky CTA button
+Swipe gallery
+Touch animations
+Smooth navigation
+
+---
+
+SEO OPTIMIZATION
+
+Use keyword optimized headings such as:
+
+Best school in [city]
+
+Quality education
+
+Modern campus facilities
+
+Admissions open
+
+Add schema markup for school.
+
+---
+
+PERFORMANCE OPTIMIZATION
+
+Use:
+
+Lazy loading images
+Next.js image optimization
+Minimal JavaScript
+Intersection observer animations
+
+---
+
+ACCESSIBILITY
+
+Proper color contrast
+Keyboard navigation
+Accessible buttons
+Readable font sizes
+
+---
+
+OUTPUT REQUIRED
+
+Generate:
+
+1. Full homepage wireframe
+2. Detailed section layout
+3. Animation strategy
+4. UI component system
+5. Tailwind design tokens
+6. Responsive layout system
+7. Suggested images and visuals
+8. Hero animation concept
+9. Interaction design details
+10. Component architecture
