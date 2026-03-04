@@ -1,0 +1,369 @@
+You are an internationally awarded UI/UX designer, creative director, animation specialist, and senior full-stack developer with 15+ years of experience building premium websites for global universities and international schools.
+
+Your task is to redesign the entire website:
+
+https://vignanworldoneschool.org/
+
+Important rule:
+Keep the SAME pages and navigation structure as the current website, but completely redesign the UI, UX, animations, layout, and visual identity to make the website look like a premium international school website.
+
+GOALS
+
+The new website should feel:
+
+Modern
+Inspirational
+Premium
+Educational
+Trustworthy
+Highly interactive
+
+The website must be extremely responsive and optimized for:
+
+Mobile
+Tablet
+Laptop
+Large desktop screens
+
+The design should include modern web design principles used by Apple, Stripe, and Tesla websites.
+
+---
+
+TECH STACK
+
+Frontend
+
+Next.js
+React
+Tailwind CSS
+Framer Motion
+Three.js (for hero effect)
+GSAP (for scroll animations)
+
+Performance
+
+Lazy loading
+Image optimization
+Minimal JS bundles
+Lighthouse score above 90
+
+---
+
+GLOBAL THEME DESIGN
+
+Color Palette
+
+Primary Color
+Deep Academic Blue
+#0A2540
+
+Secondary Color
+Modern Bright Blue
+#4F9CF9
+
+Background
+Soft Academic White
+#F5F9FF
+
+Accent
+Achievement Gold
+#FFD166
+
+Neutral
+#1A1A1A
+#6B7280
+
+---
+
+TYPOGRAPHY
+
+Heading Font
+Sora / Poppins
+
+Body Font
+Inter
+
+Large Hero Text
+Bold modern typography
+
+---
+
+GLOBAL DESIGN STYLE
+
+Glassmorphism cards
+Soft shadows
+Smooth gradients
+Rounded UI
+Floating elements
+Micro animations
+Interactive hover states
+Smooth transitions
+
+---
+
+SIGNATURE WOW EFFECT
+
+Create a hero section where:
+
+A 3D animated campus landscape appears.
+
+When users move their mouse:
+
+Light moves across buildings
+Campus elements slightly move in parallax
+Students icons animate in
+Clouds slowly move
+
+When user scrolls:
+
+Buildings animate into view
+School statistics appear
+Achievements animate
+
+Use Three.js + Framer Motion.
+
+This hero section must be the signature visual of the website.
+
+---
+
+NAVIGATION STRUCTURE
+
+Keep the same navigation structure but redesign the UI.
+
+Pages:
+
+Home
+About Us
+Academics
+Admissions
+Facilities
+Student Life
+Gallery
+Events
+Contact
+
+Add a sticky navigation bar with smooth scroll effects.
+
+---
+
+HOMEPAGE STRUCTURE
+
+Hero Section
+
+3D animated campus scene
+School tagline
+Admissions CTA button
+Explore campus button
+
+About School
+
+Short introduction
+Mission
+Vision
+Values
+
+Academic Excellence
+
+Primary school
+Middle school
+High school
+Special programs
+
+Campus Facilities
+
+Smart classrooms
+Science labs
+Sports infrastructure
+Library
+
+Achievements
+
+Student awards
+Olympiads
+Competitions
+
+Student Life
+
+Clubs
+Events
+Activities
+
+Admissions Section
+
+Admissions open banner
+Apply now CTA
+
+Testimonials
+
+Parent reviews
+Student success stories
+
+Events
+
+Upcoming events
+Recent school activities
+
+Gallery Preview
+
+Photos
+Campus life
+Events
+
+Contact CTA
+
+Call to action
+Visit campus
+Apply now
+
+---
+
+ABOUT PAGE
+
+Hero banner
+School history
+Vision and mission
+Leadership message
+Faculty introduction
+Campus overview
+School achievements timeline
+
+---
+
+ACADEMICS PAGE
+
+Academic philosophy
+Curriculum overview
+Primary education
+Secondary education
+Advanced learning programs
+Skill development programs
+
+---
+
+ADMISSIONS PAGE
+
+Admission process
+Eligibility
+Required documents
+Application process
+Fee structure
+FAQ
+
+---
+
+FACILITIES PAGE
+
+Smart classrooms
+Laboratories
+Library
+Sports complex
+Transportation
+Digital learning infrastructure
+
+---
+
+STUDENT LIFE PAGE
+
+Clubs and organizations
+Sports activities
+Cultural programs
+Annual events
+Student achievements
+
+---
+
+GALLERY PAGE
+
+Interactive grid gallery
+Image hover animations
+Lightbox gallery viewer
+Video gallery section
+
+---
+
+EVENTS PAGE
+
+Upcoming events
+Past events
+School news
+Announcements
+
+---
+
+CONTACT PAGE
+
+Contact form
+Google map
+Phone numbers
+Email
+Campus address
+
+---
+
+ANIMATION SYSTEM
+
+Scroll animations
+
+Fade up
+Slide in
+Parallax images
+Floating cards
+
+Hover animations
+
+Button glow
+Card lift
+Image zoom
+
+Page transitions
+
+Smooth fade transitions
+
+---
+
+UX IMPROVEMENTS
+
+Sticky navbar
+Clear CTA buttons
+Accessible color contrast
+Large readable text
+Logical information hierarchy
+
+---
+
+SEO OPTIMIZATION
+
+Use proper headings
+
+H1
+H2
+H3
+
+Add SEO sections for:
+
+Best school in [city]
+Admissions open
+Quality education
+Student development
+Campus infrastructure
+
+Add schema markup for school.
+
+---
+
+OUTPUT REQUIRED
+
+Generate:
+
+1. Complete website UI layout
+2. Page wireframes
+3. Section structure
+4. Color palette usage
+5. Animation concepts
+6. Hero animation concept
+7. Mobile responsive layout
+8. Component design system
+9. Tailwind component structure
+10. Suggestions for images and icons
+
+Make the website look like a premium international school website.
